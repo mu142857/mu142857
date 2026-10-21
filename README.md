@@ -7,7 +7,7 @@
 **Hi, I'm Mumu (Jiamu Shangguan).** I study Applied Mathematics with Scientific Computing and Scientific Machine Learning (AM-SciML) at the University of Waterloo. I build ML and simulation tools, and I make games on my own in Godot.
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="22,000+ Bilibili followers · 150K+ plays of my games · #53 in Audio at GMTK Game Jam 2026" />
+  <img src="assets/stats.svg" width="100%" alt="22,000+ Bilibili followers · 150K+ plays of my games · top 1% in Audio at GMTK Game Jam 2026" />
 </p>
 
 ### Machine learning & simulation
@@ -25,7 +25,7 @@ A 2D action-adventure about a hero eight pixels tall crossing an enormous world,
 <sub>Godot · GDScript · Aseprite · original soundtrack</sub>
 
 **[Until Someone Passes ↗](https://safari-mu.itch.io/until-someone-passes)** · GMTK Game Jam 2026<br>
-A short game about social anxiety, made in four days. #53 worldwide in Audio among ~10,500 entries. I led the team of three, designed it, and wrote all the code.<br>
+A short game about social anxiety, made in four days. Top 1% in Audio and top 1.5% in Narrative and Artwork among 10,382 ranked entries. I led the team of three, designed it, and wrote all the code.<br>
 <sub>Godot · GDScript</sub>
 
 **[Signal Split ↗](https://safari-mu.itch.io/signal-split)** · UW Game Jam<br>
