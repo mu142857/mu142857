@@ -7,7 +7,7 @@
 **Hi, I'm Mumu (Jiamu Shangguan).** I study Applied Mathematics with Scientific Computing and Scientific Machine Learning (AM-SciML) at the University of Waterloo. I build ML and simulation tools, and I make games on my own in Godot.
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="7,000+ Bilibili followers · #53 in Audio at GMTK Game Jam 2026 · 1st place at Claude Create-A-Thon" />
+  <img src="assets/stats.svg" width="100%" alt="22,000+ Bilibili followers · 150K+ plays of my games · #53 in Audio at GMTK Game Jam 2026" />
 </p>
 
 ### Machine learning & simulation
@@ -16,16 +16,12 @@
 Photograph the things on your desk and each one becomes an instrument in a band that never plays out of tune. Open-vocabulary detection picks out the objects; an FPGA keeps the beat.<br>
 <sub>Python · YOLO-World · MediaPipe · Zybo Z7 FPGA</sub>
 
-**[Physics Simulation ↗](https://github.com/mu142857/spring-oscillator-visualization)** · 1st place, Claude Create-A-Thon (data-viz track)<br>
-Interactive spring–mass and pendulum systems with phase-space and energy views, ranked first among 30 teams.<br>
-<sub>JavaScript · HTML Canvas</sub>
-
 **Work:** LLM-agent evaluation at C-POLAR Technologies · drone-swarm formation simulation at AUAV (2024).
 
 ### Games
 
 **[Phage ↗](https://github.com/mu142857/Phage)** · in development<br>
-A 2D action-adventure about a hero eight pixels tall crossing an enormous world, every frame drawn by hand. Its devlog series on Bilibili has 7,000+ followers and 450K+ views, and fan-designed enemies have already shipped in the build.<br>
+A 2D action-adventure about a hero eight pixels tall crossing an enormous world, every frame drawn by hand. Its devlog series on Bilibili has 22,000+ followers and 870K+ views, and fan-designed enemies have already shipped in the build.<br>
 <sub>Godot · GDScript · Aseprite · original soundtrack</sub>
 
 **[Until Someone Passes ↗](https://safari-mu.itch.io/until-someone-passes)** · GMTK Game Jam 2026<br>
