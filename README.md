@@ -7,7 +7,7 @@
 **Hi, I'm Mumu (Jiamu Shangguan).** I study Applied Mathematics with Scientific Computing and Scientific Machine Learning (AM-SciML) at the University of Waterloo. I build ML and simulation tools, and I make games on my own in Godot.
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="22,000+ Bilibili followers · 150K+ plays of my games · top 1% in Audio at GMTK Game Jam 2026" />
+  <img src="assets/stats.svg" width="100%" alt="31,000+ Bilibili followers · 240K+ plays of my games · top 1% in Audio at GMTK Game Jam 2026" />
 </p>
 
 ### Machine learning & simulation
