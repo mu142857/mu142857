@@ -12,11 +12,15 @@
 
 ### Machine learning & simulation
 
+**Little Oscar** · pixel-art generative model<br>
+A 3.2M-parameter conditional U-Net trained on 918 consented sprites from our own games, so the team can draft art in its artist's style. It generates over palette-slot tokens, which keeps every pixel on the sprite's own colour ramp; nearly every sprite in our latest jam game started as one of its drafts.<br>
+<sub>PyTorch · flow matching · discrete diffusion</sub>
+
 **[WaveLens ↗](https://github.com/mu142857/WaveLens)** · Hack the North 2026<br>
 Photograph the things on your desk and each one becomes an instrument in a band that never plays out of tune. Open-vocabulary detection picks out the objects; an FPGA keeps the beat.<br>
 <sub>Python · YOLO-World · MediaPipe · Zybo Z7 FPGA</sub>
 
-**Work:** LLM-agent evaluation at C-POLAR Technologies · drone-swarm formation simulation at AUAV (2024).
+**Work:** AI Research Associate at C-POLAR Technologies (2026), where I owned the evaluation loop for an LLM-based deep-research agent benchmarked on DeepResearch Bench · drone-swarm formation simulation at AUAV (2024).
 
 ### Games
 
@@ -24,12 +28,16 @@ Photograph the things on your desk and each one becomes an instrument in a band 
 A 2D action-adventure about a hero eight pixels tall crossing an enormous world, every frame drawn by hand. My Bilibili channel, where I post its devlogs and my web games, has 47,000+ followers and 1.4M+ views, and fan-designed enemies have already shipped in the build.<br>
 <sub>Godot · GDScript · Aseprite · original soundtrack</sub>
 
+**[Linger ↗](https://itch.io/jam/university-of-waterloo-fall-2026-game-jam/rate/5098539)** · UW Game Jam 2026 (Fall)<br>
+A narrative puzzle game made in 72 hours: 1st place in Style & Presentation, 2nd in Gameplay, and 110,000+ plays on Bilibili since release. Sole programmer: 63 GDScript files and 20 custom shaders.<br>
+<sub>Godot · GDScript · GDShader</sub>
+
 **[Until Someone Passes ↗](https://safari-mu.itch.io/until-someone-passes)** · GMTK Game Jam 2026<br>
 A short game about social anxiety, made in four days. Top 1% in Audio and top 1.5% in Narrative and Artwork among 10,382 ranked entries. I led the team of three, designed it, and wrote all the code.<br>
 <sub>Godot · GDScript</sub>
 
-**[Signal Split ↗](https://safari-mu.itch.io/signal-split)** · UW Game Jam<br>
-A 2D platformer shipped in 72 hours: 4th overall, top score in Visuals. Sole programmer, and all the art.<br>
+**[Rewind Rush ↗](https://ldjam.com/events/ludum-dare/60/rewind-rush)** · Ludum Dare 60<br>
+A co-op action platformer for up to four players on mixed keyboards and gamepads. I did direction, programming, lighting and VFX on a team of four: 66th overall of 735 entries, 60th in Graphics.<br>
 <sub>Godot · GDScript</sub>
 
 <br>
