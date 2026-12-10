@@ -7,7 +7,7 @@
 **Hi, I'm Mumu (Jiamu Shangguan).** I study Applied Mathematics with Scientific Computing and Scientific Machine Learning (AM-SciML) at the University of Waterloo. I build ML and simulation tools, and I make games on my own in Godot.
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="31,000+ Bilibili followers · 240K+ plays of my games · top 1% in Audio at GMTK Game Jam 2026" />
+  <img src="assets/stats.svg" width="100%" alt="47,000+ Bilibili followers · 430K+ plays of my games · top 1% in Audio at GMTK Game Jam 2026" />
 </p>
 
 ### Machine learning & simulation
@@ -21,7 +21,7 @@ Photograph the things on your desk and each one becomes an instrument in a band 
 ### Games
 
 **[Phage ↗](https://github.com/mu142857/Phage)** · in development<br>
-A 2D action-adventure about a hero eight pixels tall crossing an enormous world, every frame drawn by hand. Its devlog series on Bilibili has 22,000+ followers and 870K+ views, and fan-designed enemies have already shipped in the build.<br>
+A 2D action-adventure about a hero eight pixels tall crossing an enormous world, every frame drawn by hand. My Bilibili channel, where I post its devlogs and my web games, has 47,000+ followers and 1.4M+ views, and fan-designed enemies have already shipped in the build.<br>
 <sub>Godot · GDScript · Aseprite · original soundtrack</sub>
 
 **[Until Someone Passes ↗](https://safari-mu.itch.io/until-someone-passes)** · GMTK Game Jam 2026<br>
